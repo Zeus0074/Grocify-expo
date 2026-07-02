@@ -4,8 +4,8 @@ import { Image, ImageRef } from "expo-image";
 
 export default function Index() {
   return (
-    <View style={styles.container}>
-      <Text>Hello hi</Text>
+    <View className="bg-purple-500" style={styles.container}>
+      <Text className="text-orange-500 text-5xl">Hello</Text>
     <Image
       source="https://picsum.photos/200"
       style={{ width: 200, height: 200 }}
@@ -19,6 +19,5 @@ const styles = StyleSheet.create({
     flex: 1,
     alignItems: "center",
     justifyContent: "center",
-    backgroundColor: "pink",
   },
 });
